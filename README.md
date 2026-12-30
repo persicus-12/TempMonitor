@@ -189,11 +189,14 @@ Hardware sensor availability and accuracy depend on the underlying system. Fan c
 **GPU fan speed is not controlled by the TempMonitor fan-curve feature.**
 
 ## License
+Original project created by persicus-12.
 
-**License: To be decided by the project owner.**
+Original repository:
+https://github.com/persicus-12/TempMonitor
 
-No license is granted by this README. A `LICENSE` file should be added only after the project owner selects a license.
+If you use, modify, or redistribute this project, please preserve this attribution notice and acknowledge the original TempMonitor project.
 
+Modified versions should clearly identify their modifications and must not imply that they are the original project.
 ---
 
 **TempMonitor — Monitor smarter. Understand better. Cool better.**
